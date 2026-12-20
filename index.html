@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield | Cybersecurity & Ethical Hacking</title>
+    <style>
+        /* Cyber Dark Theme Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        body {
+            background-color: #0a0f18;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #05080f;
+            padding: 20px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #00ff88;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #00ff88;
+        }
+        nav a {
+            color: #e2e8f0;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #00ff88;
+        }
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: radial-gradient(circle, #112233 0%, #0a0f18 100%);
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            color: #00ff88;
+            margin-bottom: 15px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 650px;
+            margin: 0 auto 30px;
+            color: #94a3b8;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #00ff88;
+            color: #05080f;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: #00cc6a;
+        }
+        .section {
+            padding: 60px 50px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .section h2 {
+            color: #00ff88;
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 2rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background-color: #111827;
+            padding: 25px;
+            border: 1px solid #1e293b;
+            border-radius: 6px;
+            transition: border-color 0.3s;
+        }
+        .card:hover {
+            border-color: #00ff88;
+        }
+        .card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #05080f;
+            border-top: 1px solid #1e293b;
+            color: #64748b;
+            margin-top: 50px;
+        }
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: contain;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">[My Dream-CyberSecurity]</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#domains">Domains</a>
+            <a href="#tools">Tools</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Securing the Digital Frontier</h1>
+        <p>Welcome to my cybersecurity hub. Exploring ethical hacking, network defense, cryptography, and threat intelligence.</p>
+        <a href="#domains" class="btn">Explore Domains</a>
+    </section>
+
+    <section id="domains" class="section">
+        <h2>Core Cybersecurity Domains</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>01. Ethical Hacking</h3>
+                <p>Identifying and fixing vulnerabilities in web applications and networks before malicious attackers exploit them.</p>
+                <img src="./ethicalhacking.jpg" alt="" id="domains">
+            </div>
+            <div class="card">
+                <h3>02. Network Security</h3>
+                <p>Protecting data integrity and infrastructure using firewalls, intrusion detection systems, and zero-trust architecture.</p>
+                <img src="./networksecurity.jpg" alt="" id="domains" >
+            </div>
+            <div class="card">
+                <h3>03. Cryptography</h3>
+                <p>Securing communications and sensitive data through modern encryption protocols and hashing algorithms.</p>
+                <img src="./cryptography.jpg" alt="" id="domains">
+            </div>
+        </div>
+    </section>
+
+    <section id="tools" class="section">
+        <h2>Essential Security Toolkit</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Wireshark</h3>
+                <p>Deep-dive network protocol analyzer for inspecting live traffic and troubleshooting packet anomalies.</p>
+                <img src="./wireshark.jpg" alt="" id="domains">
+            </div>
+            <div class="card">
+                <h3>Nmap</h3>
+                <p>Network mapper used for host discovery, port scanning, and auditing active services.</p>
+                <img src="./nmap.jpg" alt="" id="domains">
+            </div>
+            <div class="card">
+                <h3>Burp Suite</h3>
+                <p>Integrated platform for performing security testing and vulnerability scans on web applications.</p>
+                <img src="./burpsuite.webp" alt="" id="domains">
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2026 CyberShield Security | Hosted on GitHub Pages</p>
+    </footer>
+
+</body>
+</html>
